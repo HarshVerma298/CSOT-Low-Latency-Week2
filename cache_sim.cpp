@@ -96,7 +96,6 @@ struct CacheHierarchy {
     void init() {
         l1.init();
         l2.init();
-        global_lru = 0;
     }
 };
 
